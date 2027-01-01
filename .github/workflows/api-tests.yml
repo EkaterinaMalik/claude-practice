@@ -93,7 +93,7 @@ jobs:
       # v3 is the first on node24. The inputs passed below are unchanged across the bump,
       # and `java-junit` is still the reporter Playwright's JUnit output needs.
       - name: Publish test report
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # v3.2.0
+        uses: dorny/test-reporter@14de1c42f731ff496d1e7aab59552145f4d84f13 # v3.3.3
         # !cancelled() rather than always(): cancel-in-progress above means a second
         # push cancels this run mid-suite, and on a cancelled run there is no complete
         # report to publish or upload. Still runs when an earlier step FAILED.
